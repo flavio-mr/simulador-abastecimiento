@@ -1,0 +1,21 @@
+*{
+    font-family: monospace;
+    background-color: rgb(184, 191, 198);
+}
+body { font-family: monospace; margin: 20px; }
+        .container { max-width: 800px; margin: auto; }
+        h1 { text-align: center; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .actions button { margin-right: 5px; padding: 5px 10px; cursor: pointer; }
+        .add-member-btn { display: block; width: fit-content; margin: 20px auto; padding: 10px 20px; background-color: #4c75af; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        .form-container { margin-top: 20px; padding: 20px; border: 1px solid #eee; border-radius: 5px; display: none; /* Oculto por defecto */ }
+        .form-container label, .form-container input { display: block; margin-bottom: 10px; }
+        .form-container input[type="text"] { width: calc(100% - 22px); padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        .form-container button { padding: 8px 15px; margin-right: 10px; }
+  
+input::placeholder {
+    color: #093664 !important; /* Un gris mucho más oscuro, casi negro */
+    opacity: 1; 
+}
